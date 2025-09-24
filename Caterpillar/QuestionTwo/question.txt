@@ -1,0 +1,43 @@
+import java.util.Arrays;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+
+
+public class GroupWords {
+
+  /**
+   * Given a list of words, this method will return a map keyed by the third letter
+   * of each word. The map's entries will be the list of corresponding words
+   *
+   */
+  public static Map<String, List<String>> groupWordsByThirdLetter(List<String> strings) {
+   
+  }
+
+
+  /**
+   * The main method will be called to test the groupWordsByThirdLetter method
+   *
+   */
+  public static void main(String[] args) {
+    List<String> testData = Arrays.asList("group", "word", "list", "CAP", "at",
+                                          "amount", "food", "string", "expert");
+
+    //expectedData is a sample of what would be returned
+    // given the values in the testData list
+    Map<String, List<String>> expectedData = new HashMap<>();
+    expectedData.put("o", Arrays.asList("group", "amount", "food"));
+    expectedData.put("r", Arrays.asList("word", "string"));
+    expectedData.put("s", Arrays.asList("list"));
+    expectedData.put("p", Arrays.asList("CAP", "expert"));
+    expectedData.put("", Arrays.asList("at"));
+
+    Map<String, List<String>> results = groupWordsByThirdLetter(testData);
+    boolean isExpectedResult = results.equals(expectedData);
+
+    System.out.println(isExpectedResult);
+
+  }
+
+}

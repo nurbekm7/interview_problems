@@ -1,0 +1,12 @@
+Print the numbers 1 to 30. If the given number is in the group 3, 4, 14, 17, 18 then print the string "IsCool".
+ If the given number is in the group 1, 4, 6, 17, 19 then print the string "Mark". 
+ If the number is in both groups then print "MarkIsCool".
+
+
+Example output (first 6 lines):
+1-Mark
+2-
+3-IsCool
+4-MarkIsCool
+5-
+6-Mark
