@@ -1,0 +1,1 @@
+Live java  coding interview for Revolut:  Implement the load balancer service registry. The registry should only hold unique servers and no more than 10. Extra: try to make it async
